@@ -28,3 +28,10 @@ Built-in Iris dataset from Scikit-learn.
 - Predicts the flower species.
 - Displays the model accuracy.
 - Shows a scatter plot of the Iris dataset.
+- ## Output Screenshots
+
+### Accuracy Output
+![Accuracy](accuracy_output.png)
+
+### Iris Scatter Plot
+![Iris Plot](iris_output.png)
